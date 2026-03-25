@@ -6,7 +6,8 @@ import { Menu, X } from "lucide-react";
 const links = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
-  { label: "Testimonials", href: "#testimonials" },
+  { label: "Projects", href: "#projects" },
+  { label: "Reviews", href: "#reviews" },
   { label: "Contact Us", href: "#contact" },
 ];
 
@@ -17,7 +18,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-bg/90 backdrop-blur-md border-b border-black/10">
       <div className="mx-auto max-w-7xl px-6 flex items-center justify-between h-16">
         <a href="#" className="text-lg font-black tracking-tight">
-          BEAR BUILDING
+          KFM CONSTRUCTION
         </a>
 
         {/* Desktop */}

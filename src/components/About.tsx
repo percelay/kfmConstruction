@@ -1,20 +1,20 @@
-import { Shield, Clock, Users } from "lucide-react";
+import { Shield, Award, Heart } from "lucide-react";
 
 const values = [
   {
     icon: Shield,
-    title: "50+ Years Experience",
-    text: "Decades of expertise in residential, commercial, and industrial construction.",
+    title: "Veteran Owned",
+    text: "A family run and Veteran owned business built on discipline, honor, and service.",
   },
   {
-    icon: Clock,
-    title: "Available 24/7",
-    text: "We're always just a phone call away, whenever you need us.",
+    icon: Award,
+    title: "Award Winning",
+    text: "2025 Custom Builder of the Year by the Kitsap Building Association.",
   },
   {
-    icon: Users,
-    title: "Personal Connection",
-    text: "Invested in building real relationships with every customer.",
+    icon: Heart,
+    title: "Integrity First",
+    text: "Good communication, quality craftsmanship, and integrity are our core tenets.",
   },
 ];
 
@@ -33,16 +33,13 @@ export default function About() {
           </div>
           <div className="space-y-6">
             <p className="text-text-muted text-lg leading-relaxed">
-              With over 50 years of building experience, we have made it our
-              mission to provide customers with a hassle free, solutions based
-              building process. We are able to meet all of our customers&apos;
-              needs by controlling the entire process from the design phase all
-              the way through to the build phase.
+              KFM Construction is a family run and Veteran owned business
+              specializing in new residential construction. Good communication,
+              quality craftsmanship and integrity are our core tenets.
             </p>
             <p className="text-text-muted text-lg leading-relaxed">
-              We&apos;re the best in our field&hellip; invested in developing a
-              personal connection with each and every one of our customers, by
-              providing quality service and being available to you 24/7.
+              With almost three decades of experience our team of professionals
+              will meet or exceed your expectations.
             </p>
           </div>
         </div>

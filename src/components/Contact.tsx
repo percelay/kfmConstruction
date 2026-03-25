@@ -1,14 +1,6 @@
 "use client";
 
-import { Phone, Mail, MapPin } from "lucide-react";
-
-const serviceOptions = [
-  "Residential",
-  "Commercial",
-  "Industrial",
-  "Renovation",
-  "Other",
-];
+import { Phone, Mail } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -24,13 +16,13 @@ export default function Contact() {
               Let&apos;s build something great.
             </h2>
             <p className="text-text-muted text-lg leading-relaxed mb-12 max-w-md">
-              Ready to start your project? Reach out for a free quote. We
-              respond to every inquiry — usually within a few hours.
+              Ready to start your project? Reach out and let us know how we can
+              help with your needs.
             </p>
 
             <div className="space-y-6">
               <a
-                href="tel:+14054410337"
+                href="tel:+12532559724"
                 className="flex items-center gap-4 group"
               >
                 <span className="w-12 h-12 bg-surface border border-black/10 rounded-sm flex items-center justify-center transition-colors duration-200 group-hover:border-primary/50">
@@ -44,13 +36,13 @@ export default function Contact() {
                     Phone
                   </p>
                   <p className="font-bold transition-colors duration-200 group-hover:text-primary">
-                    (405) 441-0337
+                    (253) 255-9724
                   </p>
                 </div>
               </a>
 
               <a
-                href="mailto:bearbuildingsolutions@outlook.com"
+                href="mailto:kfmooreconstruction@gmail.com"
                 className="flex items-center gap-4 group"
               >
                 <span className="w-12 h-12 bg-surface border border-black/10 rounded-sm flex items-center justify-center transition-colors duration-200 group-hover:border-primary/50">
@@ -64,37 +56,23 @@ export default function Contact() {
                     Email
                   </p>
                   <p className="font-bold transition-colors duration-200 group-hover:text-primary">
-                    bearbuildingsolutions@outlook.com
+                    kfmooreconstruction@gmail.com
                   </p>
                 </div>
               </a>
-
-              <div className="flex items-center gap-4">
-                <span className="w-12 h-12 bg-surface border border-black/10 rounded-sm flex items-center justify-center">
-                  <MapPin size={20} className="text-text-muted" />
-                </span>
-                <div>
-                  <p className="text-xs text-text-muted uppercase tracking-wider">
-                    Address
-                  </p>
-                  <p className="font-bold">
-                    3422 NW 135th St., Oklahoma City, OK 73120
-                  </p>
-                </div>
-              </div>
             </div>
           </div>
 
           {/* Right — Form */}
           <div className="bg-surface border border-black/10 rounded-sm p-8">
-            <h3 className="text-2xl font-black mb-6">Request a Quote</h3>
+            <h3 className="text-2xl font-black mb-6">Send Us a Message</h3>
             <form className="space-y-5">
               <div>
                 <label
                   htmlFor="name"
                   className="block text-xs text-text-muted uppercase tracking-wider mb-2"
                 >
-                  Full Name
+                  Name
                 </label>
                 <input
                   id="name"
@@ -102,27 +80,11 @@ export default function Contact() {
                   type="text"
                   required
                   className="w-full bg-bg border border-black/10 rounded-sm px-4 py-3 text-sm text-text-main placeholder:text-text-muted/50 focus:outline-none focus:border-primary transition-colors"
-                  placeholder="John Doe"
+                  placeholder="Your name"
                 />
               </div>
 
               <div className="grid sm:grid-cols-2 gap-5">
-                <div>
-                  <label
-                    htmlFor="phone"
-                    className="block text-xs text-text-muted uppercase tracking-wider mb-2"
-                  >
-                    Phone
-                  </label>
-                  <input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    required
-                    className="w-full bg-bg border border-black/10 rounded-sm px-4 py-3 text-sm text-text-main placeholder:text-text-muted/50 focus:outline-none focus:border-primary transition-colors"
-                    placeholder="(405) 555-0123"
-                  />
-                </div>
                 <div>
                   <label
                     htmlFor="email"
@@ -136,31 +98,57 @@ export default function Contact() {
                     type="email"
                     required
                     className="w-full bg-bg border border-black/10 rounded-sm px-4 py-3 text-sm text-text-main placeholder:text-text-muted/50 focus:outline-none focus:border-primary transition-colors"
-                    placeholder="john@example.com"
+                    placeholder="you@example.com"
+                  />
+                </div>
+                <div>
+                  <label
+                    htmlFor="phone"
+                    className="block text-xs text-text-muted uppercase tracking-wider mb-2"
+                  >
+                    Phone
+                  </label>
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    className="w-full bg-bg border border-black/10 rounded-sm px-4 py-3 text-sm text-text-main placeholder:text-text-muted/50 focus:outline-none focus:border-primary transition-colors"
+                    placeholder="(253) 555-0123"
                   />
                 </div>
               </div>
 
               <div>
                 <label
-                  htmlFor="service"
+                  htmlFor="address"
                   className="block text-xs text-text-muted uppercase tracking-wider mb-2"
                 >
-                  Service Type
+                  Address
                 </label>
-                <select
-                  id="service"
-                  name="service"
-                  required
-                  className="w-full bg-bg border border-black/10 rounded-sm px-4 py-3 text-sm text-text-main focus:outline-none focus:border-primary transition-colors appearance-none"
+                <input
+                  id="address"
+                  name="address"
+                  type="text"
+                  className="w-full bg-bg border border-black/10 rounded-sm px-4 py-3 text-sm text-text-main placeholder:text-text-muted/50 focus:outline-none focus:border-primary transition-colors"
+                  placeholder="Your address"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="subject"
+                  className="block text-xs text-text-muted uppercase tracking-wider mb-2"
                 >
-                  <option value="">Select a service</option>
-                  {serviceOptions.map((opt) => (
-                    <option key={opt} value={opt.toLowerCase()}>
-                      {opt}
-                    </option>
-                  ))}
-                </select>
+                  Subject
+                </label>
+                <input
+                  id="subject"
+                  name="subject"
+                  type="text"
+                  required
+                  className="w-full bg-bg border border-black/10 rounded-sm px-4 py-3 text-sm text-text-main placeholder:text-text-muted/50 focus:outline-none focus:border-primary transition-colors"
+                  placeholder="How can we help?"
+                />
               </div>
 
               <div>
@@ -175,7 +163,7 @@ export default function Contact() {
                   name="message"
                   rows={4}
                   className="w-full bg-bg border border-black/10 rounded-sm px-4 py-3 text-sm text-text-main placeholder:text-text-muted/50 focus:outline-none focus:border-primary transition-colors resize-none"
-                  placeholder="Tell us about your project..."
+                  placeholder="Type your message here..."
                 />
               </div>
 
@@ -183,7 +171,7 @@ export default function Contact() {
                 type="submit"
                 className="w-full bg-primary text-white font-bold py-4 rounded-sm text-sm uppercase tracking-widest transition-colors duration-200 hover:bg-black hover:text-white cursor-pointer"
               >
-                Send Request
+                Submit
               </button>
             </form>
           </div>

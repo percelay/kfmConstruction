@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Home, Building2, Factory, X, ChevronRight } from "lucide-react";
+import { MapPin, HardHat, Home, X, ChevronRight } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 interface Service {
@@ -14,45 +14,48 @@ interface Service {
 
 const services: Service[] = [
   {
+    icon: MapPin,
+    title: "Land Feasibility & Development",
+    tagline:
+      "Pre-construction guidance from lot selection through permitting and development.",
+    description:
+      "If you're just getting started with the process and need assistance with any of the pre-construction items we're here to help. Whether it be assistance in finding a suitable building lot, zoning and critical area analysis, utilities, permitting or land development, our decades of experience allows us to guide you through the process.",
+    features: [
+      "Building lot selection assistance",
+      "Zoning & critical area analysis",
+      "Utility assessment & planning",
+      "Permitting guidance",
+      "Land development coordination",
+    ],
+  },
+  {
+    icon: HardHat,
+    title: "Owner Builder Consultation",
+    tagline:
+      "Expert guidance for the DIYer looking to earn sweat equity on their project.",
+    description:
+      "For the Do It Yourselfer who wants to earn some sweat equity and be hands on with their project, we offer consultation services to answer any of your questions you might need answered during the course of your project.",
+    features: [
+      "Project planning & scheduling",
+      "Building code guidance",
+      "Subcontractor recommendations",
+      "Quality control reviews",
+      "On-site consultations",
+    ],
+  },
+  {
     icon: Home,
-    title: "Residential",
-    tagline: "Custom home building, renovations, and personalized design.",
+    title: "Residential New Construction",
+    tagline:
+      "Experienced, dependable, and affordable custom home construction.",
     description:
-      "From ground-up custom homes to full-scale renovations, we bring your vision to life with meticulous craftsmanship. Our team handles every detail — design, permitting, construction, and finishing — so you can enjoy a stress-free building experience.",
+      "We understand the importance of picking the right company that's experienced, dependable and affordable. With this service and our many others, we have the tools and experience to get the job done with the highest standards and at the best price. Let us know how we can help with your needs.",
     features: [
-      "Custom home construction",
-      "Full-scale renovations",
-      "Kitchen & bathroom remodels",
-      "Additions & expansions",
-      "Design-build integration",
-    ],
-  },
-  {
-    icon: Building2,
-    title: "Commercial",
-    tagline: "Office spaces, retail build-outs, and scalable infrastructure.",
-    description:
-      "We deliver commercial spaces that drive business results. Whether you need a modern office, a retail storefront, or a multi-use complex, our design-to-build approach ensures your project stays on budget and on schedule.",
-    features: [
-      "Office build-outs",
-      "Retail construction",
-      "Tenant improvements",
-      "Multi-use developments",
-      "ADA compliance & code work",
-    ],
-  },
-  {
-    icon: Factory,
-    title: "Industrial",
-    tagline: "Warehousing, manufacturing facilities, and heavy-duty logistics.",
-    description:
-      "Purpose-built industrial spaces designed for efficiency and durability. We specialize in large-scale projects that meet the demanding requirements of manufacturing, warehousing, and distribution operations.",
-    features: [
-      "Warehouse construction",
-      "Manufacturing facilities",
-      "Distribution centers",
-      "Cold storage facilities",
-      "Heavy equipment foundations",
+      "Custom home design & build",
+      "Foundation to finish construction",
+      "Quality materials & craftsmanship",
+      "Transparent pricing",
+      "Project management & communication",
     ],
   },
 ];
@@ -132,7 +135,7 @@ export default function Services() {
           What We Do
         </p>
         <h2 className="text-4xl md:text-5xl font-black leading-tight mb-16 max-w-2xl">
-          End-to-end construction services.
+          Full-service residential construction.
         </h2>
 
         <div className="grid md:grid-cols-3 gap-6">

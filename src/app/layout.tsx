@@ -8,9 +8,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Bear Building Solutions | Hassle-Free Building",
+  title: "KFM Construction | New Residential Construction",
   description:
-    "Over 50 years of building experience. Custom residential, commercial, and industrial construction in Oklahoma City.",
+    "Family run and Veteran owned business specializing in new residential construction. Quality craftsmanship and integrity with almost three decades of experience.",
 };
 
 export default function RootLayout({
